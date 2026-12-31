@@ -139,14 +139,15 @@ counts; their answers are not here.
 3. `gemma4:12b-it-qat` rewrote the mail, on a laptop: typos, chatter, a signature, an old thread below it, or almost no words at all.
 4. Code checked that every fact of the key still stood in the text, and dropped the mail if not: 1,000 of 1,301 were kept.
 
-The model never saw or wrote a key. The generator and the rewrite prompt are not published.
+The model wrote no part of a key. It did get a list of words to copy unchanged: the customer, the day and the references as the clean
+mail wrote them. The generator and the rewrite prompt are not published.
 
 ## Limits
 
 - **A few keys are wrong.** An AI agent, not a person, compared 64 mails with their keys and found 1 false key (95% interval 0 to 8%):
   `s3502-20300304-00788`. We left it in, because taking out the only one we found would hide the rate. Those 64 were picked at fixed
   places in the set, not by chance.
-- **All mails share one model's style.** 624 begin with "hey" or "hoi", and 303 say they were sent from a phone.
+- **All mails share one model's style.** 624 begin with "hey" or "hoi", and about 300 say in some way that they were sent from a phone.
 - **The set is easier than its style suggests.** A mail that lost a fact in the rewrite was dropped, and difficult mails lose facts more
   often. Numbers and days hold no typing errors, while people do make them there.
 - **Not covered:** blank mails, mails of many pages, garbled characters, files sent along, and planted commands. The result tells you
